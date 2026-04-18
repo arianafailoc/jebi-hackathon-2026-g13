@@ -1,0 +1,26 @@
+MINING PRODUCTIVITY ANALYSIS - CYCLES SUMMARY
+================================================================================
+
+Equipment: Hitachi EX-5600 Front Shovel
+Analysis Date: 2026-04-18 12:12:21
+Video Duration: 626.8 seconds (10.4 minutes)
+
+PRODUCTIVITY METRICS:
+--------------------------------------------------------------------------------
+Total Cycles Detected: 0
+Average Cycle Duration: 0.0 seconds
+Std Deviation: 0.0 seconds
+Min/Max: 0.0 / 0.0 seconds
+
+Cycles per Hour: 0.0
+Estimated Tons per Hour: 0 (assuming 50 tons/cycle)
+
+Equipment Uptime: 0.0%
+Downtime: 0.0%
+
+DETAILED CYCLE TIMES (first 10):
+--------------------------------------------------------------------------------
+Cycle | Start (s) | End (s) | Duration (s) | Events
+--------------------------------------------------------------------------------
+   1 |      8.87 |  127.80 |       118.93 |     13
+

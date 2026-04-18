@@ -1,0 +1,14 @@
+# Mining Productivity 2.0 - Jebi Hackathon 2026
+# Dependencias para el análisis de video e IMU
+
+# Core dependencies
+opencv-python>=4.8.0          # Video processing, frame differencing
+numpy>=1.24.0                 # Array operations, signal processing
+pandas>=2.0.0                 # Data processing, CSV reading
+scipy>=1.11.0                 # Signal analysis, peak detection
+matplotlib>=3.7.0             # Visualization (for debug.py)
+
+# Optional but recommended
+# requests>=2.31.0            # Para future API integration
+# pillow>=10.0.0              # Image processing (si se necesita)
+
